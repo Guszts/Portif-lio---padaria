@@ -1,0 +1,36 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Outfit", ui-sans-serif, system-ui, sans-serif;
+
+  --color-bakery-bg: #F7F1E8;
+  --color-bakery-sec: #F8EFE4;
+  --color-bakery-panel: #F2E3D4;
+  --color-bakery-peach: #EBC8B1;
+  --color-bakery-dark: #241411;
+  --color-bakery-body: #4E423D;
+  --color-bakery-muted: #7D6F67;
+  --color-bakery-border: #E5D8CA;
+  --color-bakery-cta: #F8644F;
+  --color-bakery-cta-hover: #EA563F;
+  --color-bakery-btn: #2B140F;
+  --color-bakery-btn-hover: #1E0F0B;
+  --color-bakery-light: #FFFFFF;
+  --color-bakery-highlight: #F6D58D;
+  --color-bakery-warm: #DFA28A;
+  --color-bakery-badge: #FDE8DF;
+}
+
+body {
+  background-color: var(--color-bakery-bg);
+  color: var(--color-bakery-body);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  color: var(--color-bakery-dark);
+  font-weight: 700;
+}
